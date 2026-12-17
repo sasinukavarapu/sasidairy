@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vercel CLI
+.vercel
+
+# Environment Secrets & API Keys
+.env
+.env*
+!.env.example
+
+# Server Database & Runtime Keys
+server/db/
+server/*.log
+*.db.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
